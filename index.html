@@ -2,6 +2,23 @@
 <html lang="ko">
 <head>
   <meta charset="utf-8">
+  <script>
+    // 디자인 A(이 페이지)와 B(b/ 폴더) 중 하나를 무작위로 보여 준다.
+    // 한 번 정해지면 같은 브라우저에서는 계속 같은 디자인이 나온다.
+    // 주소 뒤에 ?v=a 또는 ?v=b를 붙이면 원하는 디자인으로 고정할 수 있다.
+    (function () {
+      var v = null, store = null;
+      try { store = window.localStorage; } catch (e) {}
+      try {
+        var q = new URLSearchParams(location.search).get('v');
+        if (q === 'a' || q === 'b') v = q;
+        else if (store) v = store.getItem('sj-design');
+      } catch (e) {}
+      if (v !== 'a' && v !== 'b') v = Math.random() < 0.5 ? 'a' : 'b';
+      try { if (store) store.setItem('sj-design', v); } catch (e) {}
+      if (v === 'b') location.replace('b/' + location.hash);
+    })();
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>신진호 | 혼자 만드는 작은 앱들</title>
   <meta name="description" content="1인 개발자 신진호가 혼자 만들고 직접 써 보며 다듬는 앱들. PicParcel, Wash This?, Night View를 소개합니다.">
