@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>신진호 | 혼자 만드는 작은 앱들</title>
+  <meta name="description" content="1인 개발자 신진호가 혼자 만들고 직접 써 보며 다듬는 앱들. PicParcel, Wash This?, Night View를 소개합니다.">
+  <meta name="theme-color" content="#E9EEF5">
+  <link rel="canonical" href="https://shinjinho.com/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="신진호 | 혼자 만드는 작은 앱들">
+  <meta property="og:description" content="1인 개발자 신진호가 혼자 만들고 직접 써 보며 다듬는 앱들.">
+  <meta property="og:url" content="https://shinjinho.com/">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="hero">
+  <p class="wordmark">shinjinho.com</p>
+
+  <div class="hero__main">
+    <h1 class="hero__title">
+      <span class="line"><span style="--i:0">혼자 만드는</span></span>
+      <span class="line"><span style="--i:1">작은 앱들.</span></span>
+    </h1>
+    <p class="hero__text">
+      저는 신진호입니다. 필요하다고 느낀 도구를 혼자 작게 만들어 직접 써 보고, 쓸 만하면 다듬어 내놓습니다.
+      지금은 <a href="#picparcel">PicParcel</a>, <a href="#washthis">Wash This?</a>, <a href="#nightview">Night View</a> 세&nbsp;가지를 시험하고 있고, 모두 출시 전입니다.
+    </p>
+  </div>
+</header>
+
+<main>
+
+  <!-- PicParcel -->
+  <section class="band band--sky" id="picparcel" aria-labelledby="h-picparcel">
+    <div class="band__inner">
+      <div class="copy">
+        <h2 id="h-picparcel" class="app-name">PicParcel</h2>
+        <p class="lede">아이폰 사진을 원하는 Google 포토 계정으로 보냅니다.</p>
+        <p class="status">iPhone 앱(iOS 17 이상). 실기기에서 테스트 중이며 출시 전입니다.</p>
+
+        <ul class="features">
+          <li>
+            <h3>계정마다 따로</h3>
+            <p>Google 계정을 여러 개 연결해 두고, 계정을 바꾸지 않고 사진마다 보낼 계정을 고릅니다.</p>
+          </li>
+          <li>
+            <h3>끊겨도 이어서</h3>
+            <p>Wi‑Fi에서만 올리는 설정이 있고, 큰 파일은 이어 올리며, 이미 올린 사진은 다시 올리지 않습니다.</p>
+          </li>
+          <li>
+            <h3>올린 뒤까지</h3>
+            <p>Google에 올라갔는지 확인하고, 아이폰 원본을 지워도 미리보기는 남겨 둘 수 있습니다.</p>
+          </li>
+        </ul>
+
+        <p class="who">Google 계정을 여러 개 쓰거나 계정마다 저장공간이 모자란 사람이 사진을 계정별로 나눠 보관할 때 씁니다. 개발자 서버를 거치지 않고 기기와 Google 사이로만 사진이 오갑니다.</p>
+        <p><a class="out" href="https://picparcel.shinjinho.com/">PicParcel 소개 사이트 열기</a></p>
+      </div>
+
+      <figure class="visual">
+        <svg class="pp" viewBox="0 0 560 440" role="img" aria-labelledby="pp-t">
+          <title id="pp-t">사진 세 장 중 한 장이 두 번째 Google 계정으로 보내지는 모습</title>
+          <defs>
+            <linearGradient id="gSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8BC3F4"/><stop offset="1" stop-color="#EAF4FD"/></linearGradient>
+            <linearGradient id="gSun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6C27B"/><stop offset="1" stop-color="#FBEBD0"/></linearGradient>
+            <linearGradient id="gMint" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86C6A6"/><stop offset="1" stop-color="#E3F3E9"/></linearGradient>
+          </defs>
+
+          <!-- 보내는 경로 -->
+          <g fill="none" stroke="#0E2744" stroke-width="2">
+            <path d="M236 150 C300 150 300 100 356 100" stroke-dasharray="3 7" opacity=".45" stroke-linecap="round"/>
+            <path d="M236 210 C300 210 300 330 356 330" stroke-dasharray="3 7" opacity=".45" stroke-linecap="round"/>
+            <path d="M236 180 C300 180 300 215 356 215" stroke-width="3.5" stroke-linecap="round"/>
+          </g>
+          <path d="M346 207 L358 215 L346 223" fill="none" stroke="#0E2744" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- 사진 -->
+          <g transform="translate(30 215) rotate(-9)">
+            <rect width="150" height="176" rx="6" fill="#fff"/>
+            <rect x="10" y="10" width="130" height="128" rx="3" fill="url(#gMint)"/>
+            <path d="M10 118 Q55 80 90 104 T140 96 V138 H10 Z" fill="#4FA27C"/>
+          </g>
+          <g transform="translate(62 128) rotate(3)">
+            <rect width="150" height="176" rx="6" fill="#fff"/>
+            <rect x="10" y="10" width="130" height="128" rx="3" fill="url(#gSun)"/>
+            <circle cx="98" cy="52" r="17" fill="#F2A33C"/>
+            <path d="M10 112 Q50 86 84 106 T140 100 V138 H10 Z" fill="#C98B4B"/>
+          </g>
+          <g transform="translate(92 42) rotate(10)">
+            <rect width="150" height="176" rx="6" fill="#fff"/>
+            <rect x="10" y="10" width="130" height="128" rx="3" fill="url(#gSky)"/>
+            <path d="M10 122 L50 66 L78 100 L100 78 L140 122 V138 H10 Z" fill="#3E78B8"/>
+            <rect x="10" y="148" width="64" height="8" rx="4" fill="#0E2744" opacity=".12"/>
+          </g>
+
+          <!-- 계정 -->
+          <g font-family="inherit">
+            <rect x="360" y="60" width="170" height="80" rx="14" fill="#fff" opacity=".7"/>
+            <text x="382" y="94" font-size="19" font-weight="700" fill="#0E2744">계정 1</text>
+            <text x="382" y="118" font-size="14" fill="#0E2744" opacity=".7">Google 포토</text>
+
+            <rect x="360" y="175" width="170" height="80" rx="14" fill="#0E2744"/>
+            <text x="382" y="209" font-size="19" font-weight="700" fill="#fff">계정 2</text>
+            <text x="382" y="233" font-size="14" fill="#fff" opacity=".8">Google 포토</text>
+
+            <rect x="360" y="290" width="170" height="80" rx="14" fill="#fff" opacity=".7"/>
+            <text x="382" y="324" font-size="19" font-weight="700" fill="#0E2744">계정 3</text>
+            <text x="382" y="348" font-size="14" fill="#0E2744" opacity=".7">Google 포토</text>
+          </g>
+        </svg>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Wash This? -->
+  <section class="band band--aqua" id="washthis" aria-labelledby="h-washthis">
+    <div class="band__inner band__inner--flip">
+      <div class="copy">
+        <h2 id="h-washthis" class="app-name">Wash This?<small>이거 빨까?</small></h2>
+        <p class="lede">옷장을 정리하고, 함께 빨 옷을 묶어 추천하는 세탁 도우미입니다.</p>
+        <p class="status">iPhone 앱(iOS 17 이상). 개인 기기에서 테스트 중이며 출시 전입니다.</p>
+
+        <ul class="features">
+          <li>
+            <h3>택만 찍어 두면</h3>
+            <p>옷 사진은 배경을 지우고, 제품 택과 세탁 택 사진에서는 글자와 세탁 기호를 읽어 옷장에 등록합니다.</p>
+          </li>
+          <li>
+            <h3>함께 빨 묶음으로</h3>
+            <p>세탁 바구니에 담은 옷을 함께 빨 수 있는 묶음으로 나누고, 코스와 온도를 추천합니다.</p>
+          </li>
+          <li>
+            <h3>입은 날 기록</h3>
+            <p>매일 입은 옷을 사진과 옷 태그로 달력에 기록하고, 공유 이미지도 만듭니다.</p>
+          </li>
+        </ul>
+
+        <p class="who">옷마다 세탁 방법이 달라 빨래를 나눌 때마다 택을 확인하는 사람을 위한 앱입니다.</p>
+        <p><a class="out" href="https://washthis.shinjinho.com/">Wash This? 안내 페이지 열기</a></p>
+      </div>
+
+      <figure class="visual">
+        <div class="tag" role="img" aria-label="세탁 택 모양의 예시. 흰 티셔츠, 양말, 손수건은 30도 표준 코스로, 청바지는 40도로 따로 빨도록 묶어 둔 모습">
+          <div class="tag__face" aria-hidden="true">
+            <p class="tag__title">이거 빨까?</p>
+
+            <div class="symbols">
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M5 14 H43 L38 38 H10 Z"/>
+                <path d="M12 22 q3.25 -3 6.5 0 t6.5 0 t6.5 0"/>
+                <text x="24" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="currentColor" stroke="none">30</text>
+              </svg>
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M24 7 L43 40 H5 Z"/>
+                <path d="M10 13 L38 41 M38 13 L10 41"/>
+              </svg>
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <rect x="7" y="7" width="34" height="34"/>
+                <circle cx="24" cy="24" r="11"/>
+                <path d="M7 7 L41 41 M41 7 L7 41"/>
+              </svg>
+              <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+                <path d="M6 37 H42 L37 22 Q35 15 28 15 H6 Z"/>
+                <circle cx="24" cy="27" r="2" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+
+            <ul class="bundles">
+              <li>
+                <strong>묶음 1</strong>
+                <span>흰 티셔츠, 양말, 손수건</span>
+                <em>30°C, 표준 코스</em>
+              </li>
+              <li>
+                <strong>묶음 2</strong>
+                <span>청바지</span>
+                <em>40°C, 단독 세탁</em>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <div class="dusk" aria-hidden="true"></div>
+
+  <!-- Night View -->
+  <section class="band band--night" id="nightview" aria-labelledby="h-nightview">
+    <div class="band__inner">
+      <div class="copy">
+        <h2 id="h-nightview" class="app-name">Night View<small>Safari 다크 모드</small></h2>
+        <p class="lede">Safari 웹사이트를 눈이 편한 다크 테마로 바꿔 주는 Mac 확장입니다.</p>
+        <p class="status">Mac 앱과 Safari 확장 프로그램(macOS 14 이상). 한국어, 영어, 중국어(간체)를 지원하며, 로컬에서 테스트 중이고 출시 전입니다.</p>
+
+        <ul class="features">
+          <li>
+            <h3>사이트마다 따로</h3>
+            <p>동적 테마와 색상 반전 중에 고르고, 밝기와 대비를 사이트별로 저장합니다.</p>
+          </li>
+          <li>
+            <h3>읽기 어려운 글자는 자동으로</h3>
+            <p>화면에서 읽기 어려운 글자를 찾아 보정을 미리 보여 주고, 마음에 들면 저장합니다.</p>
+          </li>
+          <li>
+            <h3>켜는 때를 정해서</h3>
+            <p>항상 켜기, 시스템 다크 모드 따르기, 지정한 시간에만 켜기 중에 고를 수 있고, 원래 어두운 사이트는 그대로 둡니다.</p>
+          </li>
+        </ul>
+
+        <p class="who">밤늦게 Mac으로 웹을 보거나 밝은 페이지가 눈에 부담스러운 Safari 사용자를 위한 앱입니다.</p>
+        <p><a class="out" href="https://nightview.shinjinho.com/">Night View 지원 페이지 열기</a></p>
+      </div>
+
+      <figure class="visual">
+        <div class="nv" style="--pos:50%">
+          <div class="nv__win nv__win--light" aria-hidden="true">
+            <div class="nv__bar"><i></i><i></i><i></i><span>example.com/article</span></div>
+            <div class="nv__page">
+              <p class="nv__h">밤에 읽는 글</p>
+              <p class="nv__p">화면이 밝으면 눈이 먼저 지칩니다.</p>
+              <div class="nv__lines"><b></b><b></b><b class="short"></b></div>
+              <div class="nv__img"></div>
+              <span class="nv__btn">계속 읽기</span>
+            </div>
+          </div>
+          <div class="nv__win nv__win--dark" aria-hidden="true">
+            <div class="nv__bar"><i></i><i></i><i></i><span>example.com/article</span></div>
+            <div class="nv__page">
+              <p class="nv__h">밤에 읽는 글</p>
+              <p class="nv__p">화면이 밝으면 눈이 먼저 지칩니다.</p>
+              <div class="nv__lines"><b></b><b></b><b class="short"></b></div>
+              <div class="nv__img"></div>
+              <span class="nv__btn">계속 읽기</span>
+            </div>
+          </div>
+          <input class="nv__range" type="range" min="0" max="100" value="50" aria-label="다크 테마가 적용되는 범위">
+          <div class="nv__handle" aria-hidden="true"><span></span></div>
+        </div>
+        <figcaption>화면 위를 좌우로 끌어 보세요.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__inner">
+    <p class="wordmark">shinjinho.com</p>
+    <p>1인 개발자 신진호가 작게 만들고 직접 써 보는 앱들.</p>
+    <p class="foot__small">&copy; 2026 신진호</p>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
